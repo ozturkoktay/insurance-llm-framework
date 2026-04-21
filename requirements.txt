@@ -1,11 +1,11 @@
 # Core dependencies
-streamlit==1.31.1
-langchain==0.1.4
-transformers==4.36.2
-torch==2.1.2
+streamlit==1.54.0
+langchain==0.2.5
+transformers==5.0.0rc3
+torch==2.8.0
 accelerate==0.25.0
 peft==0.7.1
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # LLM Libraries
 llama-cpp-python==0.2.26
@@ -15,14 +15,14 @@ bitsandbytes==0.41.3
 evaluate==0.4.1
 rouge-score==0.1.2
 sacrebleu==2.3.1
-nltk==3.8.1
+nltk==3.9.4
 bert-score==0.3.13
 
 # Data processing
 pandas==2.1.4
 numpy==1.26.3
 pyyaml==6.0.1
-tqdm==4.66.1
+tqdm==4.66.3
 
 # UI enhancement
 streamlit-extras==0.3.5
@@ -30,6 +30,6 @@ plotly==5.18.0
 altair==5.2.0
 
 # Testing
-pytest==7.4.3
+pytest==9.0.3
 pytest-cov==4.1.0
 pytest-mock==3.12.0 
